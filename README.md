@@ -1,6 +1,6 @@
 # 二胡演奏技法识别器 WebUI
-[![license](https://img.shields.io/github/license/monetjoe/erhu_playing_tech.svg)](./LICENSE)
-[![auto-sync](https://github.com/monetjoe/erhu_playing_tech/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/monetjoe/erhu_playing_tech/actions/workflows/auto-sync.yml)
+[![license](https://img.shields.io/github/license/ccmusic-database/erhu_playing_tech.svg)](./LICENSE)
+[![auto-sync](https://github.com/ccmusic-database/erhu_playing_tech/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/ccmusic-database/erhu_playing_tech/actions/workflows/auto-sync.yml)
 [![hf](https://img.shields.io/badge/huggingface-erhu__playing__tech-ffd21e.svg)](https://huggingface.co/spaces/ccmusic-database/erhu_playing_tech)
 [![ms](https://img.shields.io/badge/modelscope-erhu__playing__tech-624aff.svg)](https://modelscope.cn/studios/ccmusic-database/erhu_playing_tech)
 
